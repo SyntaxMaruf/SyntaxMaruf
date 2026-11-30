@@ -75,9 +75,9 @@ Hi, I'm **Maruf Billah**, also known as **SyntaxMaruf**. I'm a Computer Science 
 | **AI Dev Fest 2026** | Attended the **Prompt Battle** | ✅ Received |
 | **TAKE OFF Programming Contest** | Preliminary: **40th** · Final Round: **32nd** | ✅ Received |
 
-| 📁 Repository | 📝 What's inside | 🛠️ Stack |
-|:--|:--|:--:|
-| [**Restaurant Order System**](https://github.com/SyntaxMaruf/Restaurant-Order-System) | My first complete C project, from menu to final cash memo. | `C` |
+| 📜 Repository | 📝 What's inside |
+|:--|:--| 
+| [**Certificate**](https://github.com/SyntaxMaruf/Certificate-) | My first complete C project, from menu to final cash memo. |
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
