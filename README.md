@@ -68,16 +68,18 @@ Hi, I'm **Maruf Billah**, also known as **SyntaxMaruf**. I'm a Computer Science 
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
-## 🏆 Achievements & Certificates
+## 🏆 Achievements
 
-| 🎖️ Event | 📍 Result | 📜 Certificate |
+| 🎖️ Event | 📍 Result | 📄 Certificate |
 |---|---|---|
 | **AI Dev Fest 2026** | Attended the **Prompt Battle** | ✅ Received |
 | **TAKE OFF Programming Contest** | Preliminary: **40th** · Final Round: **32nd** | ✅ Received |
 
-| 📜 Repository | 📝 What's inside |
+## 📜 Certificates
+
+| 🗞️ Repository | 📝 What's inside |
 |:--|:--| 
-| [**Certificate**](https://github.com/SyntaxMaruf/Certificate-) | My first complete C project, from menu to final cash memo. |
+| [**Certificate**](https://github.com/SyntaxMaruf/Certificate-) | The gallery reads the public files in this repository. |
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
