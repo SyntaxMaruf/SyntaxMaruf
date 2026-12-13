@@ -37,6 +37,7 @@ Hi, I'm **Maruf Billah**, also known as **SyntaxMaruf**. I'm a Computer Science 
 | 📁 Repository | 📝 What's inside | 🛠️ Stack |
 |:--|:--|:--:|
 | [**Progress Diary**](https://syntaxmaruf.github.io/progressdiary.html) | "This is my first web app!" For my personal use.<br>Your day. Your pace. Your progress. A personal diary for study, routines, sleep, spending, and reflection. | `HTML & JavaScript` |
+| [**ROADREADY Rent A Car**](https://github.com/SyntaxMaruf/RoadReady-Rent-A-Car) | A C project built with friends to manage car bookings, waiting lists, and rental costs using data structures and local file storage. | `C` |
 | [**Restaurant Order System**](https://github.com/SyntaxMaruf/Restaurant-Order-System) | My first complete C project, from menu to final cash memo. | `C` |
 | [**DIU Bus Seat Booking System**](https://github.com/SyntaxMaruf/DIU-Bus-Seat-Booking-System) | Book DIU bus seats, calculate route fares, and cancel tickets. | `C` |
 | [**Income & Expense Tracker**](https://github.com/SyntaxMaruf/Personal-Expense-Tracker) | Track income, record expenses, and see where your money goes. | `C` |
