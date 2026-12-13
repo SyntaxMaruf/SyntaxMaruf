@@ -1,8 +1,4 @@
-<div align="center">
-
-<img src="assets/banner.svg" alt="Maruf Billah — SyntaxMaruf" width="100%"/>
-
-<br/>
+[![Maruf Billah — Visit My Portfolio](portfolio-banner.svg)](https://syntaxmaruf.github.io/)</div></br>
 
 ![Visitors](https://komarev.com/ghpvc/?username=SyntaxMaruf&style=for-the-badge&color=3DDC84&labelColor=0b0f0c&label=VISITORS)
 ![Followers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSyntaxMaruf&query=%24.followers&label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=white&color=FFB000&labelColor=0b0f0c&v=2)
@@ -12,7 +8,11 @@
 ### **Code • Learn • Build • Debug • Repeat**
 **`SyntaxMaruf` • <b>CSE</b> • <b>Daffodil International University</b>** <br><div align="center">
 
-[![Maruf Billah — Visit My Portfolio](portfolio-banner.svg)](https://syntaxmaruf.github.io/)</div></br>
+<div align="center">
+
+<img src="assets/banner.svg" alt="Maruf Billah — SyntaxMaruf" width="100%"/>
+
+<br/>
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 </div>
