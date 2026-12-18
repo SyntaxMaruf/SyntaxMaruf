@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Maruf Billah — SyntaxMaruf" width="100%"/>
+<img src="assets/maruf-billah-profile-card.jpg" alt="Maruf Billah — SyntaxMaruf" width="100%"/>
 
 <br/>
 
