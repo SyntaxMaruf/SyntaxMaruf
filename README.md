@@ -74,7 +74,7 @@ Hi, I'm **Maruf Billah**, also known as **SyntaxMaruf**. I'm a Computer Science 
 | 🎖️ Event | 📍 Result | 📄 Certificate | 📆 Season |
 |---|---|---|---|
 | [**AI Dev Fest 2026**](https://allevents.in/dhaka/ai-dev-fest-2026/200030741466924) | Attended the **Prompt Battle** | ✅ Received | Fall 2026 |
-| [**TAKE OFF Programming Contest**](https://toph.co/diu-take-off) | Preliminary: **40th** · Final Round: **32nd** | ✅ Received | Summer 2026 |
+| [**TAKE OFF Programming Contest Summer 2026**](https://toph.co/diu-take-off) | Preliminary: **40th** · Final Round: **32nd** | ✅ Received | Summer 2026 |
 
 ## 📜 Certificates
 
